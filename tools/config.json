@@ -1,0 +1,33 @@
+{
+ "n": 4596,
+ "name": "Game Night Memories Organizer",
+ "function": "game night memories organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffb86c",
+ "layout": "bench",
+ "port": 45960,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (memory albums)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"28\" width=\"72\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"48\" r=\"8\" fill=\"#ffb86c\"/><path d=\"M24 84 l24 -22 16 14 12 -10 20 18\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
